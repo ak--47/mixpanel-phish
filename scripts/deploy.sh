@@ -14,4 +14,5 @@ gcloud alpha functions deploy mixpanel-phish \
 	--timeout=3600 \
 	--max-instances=100 \
 	--min-instances=0 \
-	--concurrency=1
+	--concurrency=1 \
+	--service-account mixpanel-phish-prod-ak@mixpanel-gtm-training.iam.gserviceaccount.com
